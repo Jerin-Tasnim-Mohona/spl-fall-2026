@@ -5,9 +5,9 @@ Welcome to my programming practice repository!
 
 ## Student Information
 
-- **Name:**
-- **Student ID:**
-- **Section:**
+- **Name:JERIN TASNIM MOHONA**
+- **Student ID:0112620048**
+- **Section:O**
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
 - **Trimester:**
